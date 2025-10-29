@@ -1,4 +1,30 @@
+# requirements.txt
+fastapi
+uvicorn
+# your AI libs (e.g., openai, grok-api)
+
+# main.py (example FastAPI for agent)
+from fastapi import FastAPI
+app = FastAPI()
+
+@app.get("/")
+def root(): return {"msg": "AI Agent Live!"}
+
+@app.get("/health")  # Required for pinger
+def health(): return {"status": "ok"}
+
+@app.post("/agent")  # Your AI endpoint
+async def agent(prompt: str):
+    # Call Grok/other AI
+    return {"response": "Generated!"}
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=10000)
+
 yfinance
 pandas
 requests
 pyyaml
+schwab-py
+flask

@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: spx-agent-cron
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python spx_agent.py
+    schedule: "40 15 * * 1-5"  # 3:40 PM ET Mon-Fri (UTC 19:40)
