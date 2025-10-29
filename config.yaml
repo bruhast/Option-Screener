@@ -1,0 +1,20 @@
+account:
+  size: 150000
+  risk_percent: 2.0
+
+#api:
+  #polygon: "VqD9IgykXx1_Ho7Dm5H2y1B1hPKosXaa"
+
+account:
+  size: 150000
+  risk_percent: 2.0
+  number: "YOUR_ACCOUNT_NUMBER"  # e.g., 123456789
+
+schwab:
+  app_key: "YOUR_APP_KEY"
+  app_secret: "YOUR_APP_SECRET"
+  totp_secret: "YOUR_TOTP_SECRET"  # Base32 from Authy
+
+discord:
+  webhook_url: "https://discord.com/api/webhooks/1433097367325900952/1BTKmzC9cFTVaMh0P67TKvCnxi94x98uhXzgrH3DrTjL5tLoIQxizJmn3_8h_SHAG9Ml"  # ← PASTE HERE
+  enabled: true
